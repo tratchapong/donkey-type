@@ -1,0 +1,46 @@
+html {
+  font-family: 'Courier New', Courier, monospace
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.start-btn {
+  display: block;
+  margin : auto;
+  
+}
+
+.timer-area {
+  text-align: center;
+}
+
+.type-area {
+  position: relative;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.org-text, .typing-text {
+  font-weight: 100;
+  padding: 4px 8px;
+  position: absolute;
+  /* top: 0;
+  left: 0; */
+  background-color: silver;
+  /* text-align: justify; */
+  inset-inline: 20px;
+}
+
+.typing-text {
+  color: blue;
+  z-index: 10;
+  outline : none;
+  background-color: #fff0;
+}
+
+.score-area {
+  color: blueviolet;
+  font-size: 40px;
+}
